@@ -45,4 +45,13 @@ I hope I covered the main purpose of the project, now it is the time to add your
 
 I'll add another doc for some of the uses can be made with the sensors and drawing sketch.
 
+Recruiting team partners:
+- experienced / want to learn: creating html gui/android app
+- experienced / want to learn: establish Wi-Fi network and connections between components.
+- experienced / want to learn: electrical circuit, components connections and power sources.
+- experienced / want to learn: programmers for main unit and sensors units.
+- experienced / want to learn: people with good will and time :)
+
+you are all most welcome to sign in and start working.
+
 **Hope you liked it :)**
